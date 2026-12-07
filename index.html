@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Your Name] | MIS Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#top" class="brand">[Your Name]</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about">About &amp; Skills</a></li>
+          <li><a href="#projects">Projects &amp; Experience</a></li>
+          <li><a href="#lab">AI &amp; Tech Lab</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HOMEPAGE / HERO -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">MIS 3305 &bull; Management Information Systems</p>
+          <h1>Hi, I&apos;m <span class="accent">[Your Full Name]</span>.</h1>
+          <p class="lead">
+            [Brief 2–3 sentence intro: e.g., I am a Management Information Systems student passionate about turning messy data into clear decisions, building practical web tools, and connecting business strategy with modern technology.]
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="resume.pdf" download class="btn btn-secondary">Download Resume (PDF)</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick Profile Highlights">
+          <p class="card-label">At a Glance</p>
+          <ul class="stat-list">
+            <li>
+              <strong>Major</strong>
+              <span>Management Information Systems (MIS)</span>
+            </li>
+            <li>
+              <strong>Focus Areas</strong>
+              <span>Data Analytics, Systems Analysis, Web &amp; AI</span>
+            </li>
+            <li>
+              <strong>Location</strong>
+              <span>[City, State]</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT ME / SKILLS / EDUCATION -->
+    <section id="about" class="section alt-bg">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Background &amp; Capabilities</p>
+          <h2>About Me &amp; Skills</h2>
+        </div>
+
+        <div class="two-col">
+          <article class="card">
+            <h3>Background, Interests &amp; Goals</h3>
+            <p>
+              <strong>Background:</strong> [Share your academic journey, university/education details, and foundational experiences.]
+            </p>
+            <p>
+              <strong>Interests:</strong> [Share what excites you—such as business intelligence, product design, workflow automation, or cybersecurity.]
+            </p>
+            <p>
+              <strong>Goals:</strong> [Share your short- and long-term career goals, such as landing an analytics/consulting internship or full-time role.]
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Relevant Skills</h3>
+            <div class="filter-bar" role="group" aria-label="Filter skills by category">
+              <button type="button" class="chip active" data-skill-filter="all">All</button>
+              <button type="button" class="chip" data-skill-filter="technical">Technical</button>
+              <button type="button" class="chip" data-skill-filter="business">Business &amp; Tools</button>
+            </div>
+
+            <ul class="skill-tags" id="skill-list">
+              <li class="skill-tag" data-category="technical">SQL &amp; Relational Databases</li>
+              <li class="skill-tag" data-category="technical">HTML5, CSS3 &amp; JavaScript</li>
+              <li class="skill-tag" data-category="technical">Python / Data Cleaning</li>
+              <li class="skill-tag" data-category="business">Tableau / Power BI</li>
+              <li class="skill-tag" data-category="business">Systems Analysis &amp; Process Mapping</li>
+              <li class="skill-tag" data-category="business">Excel (PivotTables, XLOOKUP)</li>
+              <li class="skill-tag" data-category="business">Git &amp; GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS & EXPERIENCE -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects &amp; Experience</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card project-card">
+            <span class="badge">Coursework / Project 1</span>
+            <h3>[Project or Coursework Title 1]</h3>
+            <p>
+              [Describe the problem, what you built or analyzed, tools used, and the measurable outcome or takeaway.]
+            </p>
+            <ul class="meta-list">
+              <li><strong>Role:</strong> [e.g., Team Lead / Data Analyst]</li>
+              <li><strong>Tools:</strong> [e.g., SQL, Excel, Flowcharting]</li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <span class="badge">Experience / Project 2</span>
+            <h3>[Internship, Job, or Accomplishment Title 2]</h3>
+            <p>
+              [Describe your responsibilities, key accomplishments, or a specific problem you solved.]
+            </p>
+            <ul class="meta-list">
+              <li><strong>Role:</strong> [e.g., Intern / Operations Associate]</li>
+              <li><strong>Impact:</strong> [e.g., Streamlined reporting / Improved accuracy]</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVITY / INTERACTIVE FEATURE -->
+    <section id="lab" class="section alt-bg">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive Feature</p>
+          <h2>MIS Role &amp; Skill Match Explorer</h2>
+          <p class="subtext">
+            Select a career path to see how core MIS strengths align and preview a quick readiness checklist.
+          </p>
+        </div>
+
+        <div class="card explorer-card">
+          <div class="role-buttons" role="group" aria-label="Choose a career focus">
+            <button type="button" class="btn btn-secondary role-btn active" data-role="analyst">Data / BI Analyst</button>
+            <button type="button" class="btn btn-secondary role-btn" data-role="pm">Tech / Business Analyst</button>
+            <button type="button" class="btn btn-secondary role-btn" data-role="consultant">IT Consultant</button>
+          </div>
+
+          <div id="role-output" class="role-output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & RESUME -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Contact &amp; Resume</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Connect With Me</h3>
+            <p>Feel free to reach out regarding internships, entry-level MIS roles, or project collaboration.</p>
+            <ul class="contact-list">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:your.name@example.com">your.name@example.com</a>
+              </li>
+              <li>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">linkedin.com/in/your-profile</a>
+              </li>
+              <li>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">github.com/your-username</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card resume-box">
+            <h3>Curriculum Vitae / Resume</h3>
+            <p>Download a copy of my current resume in PDF format.</p>
+            <p class="hint">Make sure to place your actual <code>resume.pdf</code> file inside the same repository folder.</p>
+            <a href="resume.pdf" download class="btn btn-primary">Download Resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> [Your Name]. Built with HTML, CSS &amp; JavaScript for MIS 3305.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
