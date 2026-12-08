@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Page title in browser tab -->
+  <title>Zachary J. Myers | Marketing &amp; Management Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <!-- EDIT: Top-left brand / name -->
+      <a href="#top" class="brand">Zachary J. Myers</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- EDIT: Top navigation links -->
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#about">About &amp; Skills</a></li>
+          <li><a href="#projects">Experience</a></li>
+          <li><a href="#lab">Role Explorer</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HOMEPAGE / HERO -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <!-- EDIT: Eyebrow label, main headline, and intro paragraph -->
+          <p class="eyebrow">Baylor University &bull; Marketing &amp; Management</p>
+          <h1>Hi, I&apos;m <span class="accent">Zachary J. Myers</span>.</h1>
+          <p class="lead">
+            Marketing and Management student at Baylor University with experience in student recruitment, public engagement, presentations, and relationship building. Demonstrated ability to communicate with diverse audiences, represent an organization professionally, and support outreach initiatives through collaboration and effective communication.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Experience</a>
+            <!-- EDIT: Resume PDF filename if different from resume.pdf -->
+            <a href="resume.pdf" download class="btn btn-secondary">Download Resume (PDF)</a>
+          </div>
+        </div>
+
+        <!-- EDIT: Right-side quick summary card -->
+        <aside class="hero-card" aria-label="Quick Profile Highlights">
+          <p class="card-label">At a Glance</p>
+          <ul class="stat-list">
+            <li>
+              <strong>Education</strong>
+              <span>BBA in Marketing &amp; Management (Expected May 2028)</span>
+            </li>
+            <li>
+              <strong>GPA &amp; Honors</strong>
+              <span>3.52 GPA &bull; Dean&apos;s Academic Honor List (Fall &apos;24, Spring &apos;25)</span>
+            </li>
+            <li>
+              <strong>Location</strong>
+              <span>Waco, TX</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT ME / SKILLS / EDUCATION -->
+    <section id="about" class="section alt-bg">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Background &amp; Capabilities</p>
+          <h2>About Me &amp; Skills</h2>
+        </div>
+
+        <div class="two-col">
+          <!-- EDIT: Background, Interests & Goals -->
+          <article class="card">
+            <h3>Background, Interests &amp; Goals</h3>
+            <p>
+              <strong>Background:</strong> Pursuing a BBA in Marketing and Management at Baylor University (3.52 GPA, Dean&apos;s Academic Honor List for Fall 2024 and Spring 2025), with hands-on experience in campus admissions, international business study abroad across six European countries, and investment banking internship work at Parks Paton Hoepfl &amp; Brown (PPHB).
+            </p>
+            <p>
+              <strong>Interests:</strong> Client presentations, market and competitive research, cross-cultural business communications, organizational behavior and leadership, campus community life, and scouting/service leadership.
+            </p>
+            <p>
+              <strong>Goals:</strong> Seeking to contribute strong interpersonal, leadership, and marketing skills as an Intern while building a career across marketing operations, outreach, business development, and leadership roles.
+            </p>
+          </article>
+
+          <!-- EDIT: Skill filter chips and skill items (set data-category to "technical" or "business") -->
+          <article class="card">
+            <h3>Relevant Skills &amp; Involvement</h3>
+            <div class="filter-bar" role="group" aria-label="Filter skills by category">
+              <button type="button" class="chip active" data-skill-filter="all">All</button>
+              <button type="button" class="chip" data-skill-filter="technical">Research &amp; Analysis</button>
+              <button type="button" class="chip" data-skill-filter="business">Leadership &amp; Outreach</button>
+            </div>
+
+            <ul class="skill-tags" id="skill-list">
+              <li class="skill-tag" data-category="technical">Market Research &amp; Competitive Analysis</li>
+              <li class="skill-tag" data-category="technical">CIM Review &amp; Company Positioning</li>
+              <li class="skill-tag" data-category="technical">Client Presentations &amp; Transaction Materials</li>
+              <li class="skill-tag" data-category="technical">Cross-Cultural Business Analysis</li>
+              <li class="skill-tag" data-category="business">Student Recruitment &amp; Public Engagement</li>
+              <li class="skill-tag" data-category="business">Itinerary &amp; Visit Logistics Coordination</li>
+              <li class="skill-tag" data-category="business">Organizational Behavior &amp; Leadership</li>
+              <li class="skill-tag" data-category="business">Eagle Scout (Earned May 2023)</li>
+              <li class="skill-tag" data-category="business">Baylor Golden Wave Band &amp; Drumline</li>
+              <li class="skill-tag" data-category="business">Alpha Lambda Delta Honor Society</li>
+              <li class="skill-tag" data-category="business">Baylor Cru &amp; Christian Business Leaders</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Experience</p>
+          <h2>Experience &amp; Highlights</h2>
+        </div>
+
+        <div class="cards-grid">
+          <!-- EDIT: Experience / Project Card 1 -->
+          <article class="card project-card">
+            <span class="badge">May 2025 – Present &bull; Waco, TX</span>
+            <h3>Baylor Experience and Admissions Representative</h3>
+            <p>
+              Conduct engaging campus tours for prospective students and families while representing Baylor University&apos;s brand, coordinating personalized visit experiences with admissions staff and academic departments, and managing visitor itineraries and logistics.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Organization:</strong> Baylor University</li>
+              <li><strong>Focus:</strong> Recruitment, Public Engagement &amp; Logistics</li>
+            </ul>
+          </article>
+
+          <!-- EDIT: Experience / Project Card 2 -->
+          <article class="card project-card">
+            <span class="badge">May/June 2026 &bull; Houston, TX</span>
+            <h3>Summer Intern — Parks Paton Hoepfl &amp; Brown (PPHB)</h3>
+            <p>
+              Assisted in developing client presentations and transaction materials for strategic business and acquisition discussions, conducted market and competitive research to identify prospective acquisition opportunities, and reviewed Confidential Information Memorandums (CIMs) to build exposure to sell-side processes, company positioning, and buyer outreach.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Also in Summer 2026:</strong> Baylor European Business Seminar (June/July 2026) across six European countries</li>
+              <li><strong>Focus:</strong> Research, Positioning, Presentations &amp; Global Business</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVITY / INTERACTIVE FEATURE -->
+    <section id="lab" class="section alt-bg">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive Feature</p>
+          <h2>Career &amp; Skill Alignment Explorer</h2>
+          <p class="subtext">
+            Select a focus area to see how Marketing, Management, outreach, and analytical experience connect.
+          </p>
+        </div>
+
+        <div class="card explorer-card">
+          <!-- EDIT: Role buttons (data-role keys match roleData in script.js) -->
+          <div class="role-buttons" role="group" aria-label="Choose a career focus">
+            <button type="button" class="btn btn-secondary role-btn active" data-role="marketing">Marketing &amp; Outreach</button>
+            <button type="button" class="btn btn-secondary role-btn" data-role="strategy">Business &amp; Strategy</button>
+            <button type="button" class="btn btn-secondary role-btn" data-role="leadership">Leadership &amp; Client Relations</button>
+          </div>
+
+          <div id="role-output" class="role-output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & RESUME -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Contact &amp; Resume</h2>
+        </div>
+
+        <div class="two-col">
+          <!-- EDIT: Contact details -->
+          <div class="card">
+            <h3>Connect With Me</h3>
+            <p>1001 Speight Avenue, Apt. 327 &bull; Waco, TX 76706</p>
+            <ul class="contact-list">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:zach_myers2@baylor.edu">zach_myers2@baylor.edu</a>
+              </li>
+              <li>
+                <strong>Phone:</strong>
+                <a href="tel:+17134719004">(713) 471-9004</a>
+              </li>
+              <li>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/zach-j-myers/" target="_blank" rel="noopener noreferrer">linkedin.com/in/zach-j-myers</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- EDIT: Resume download card -->
+          <div class="card resume-box">
+            <h3>Curriculum Vitae / Resume</h3>
+            <p>Download a PDF copy of my resume.</p>
+            <p class="hint">Upload your resume to the repository as <code>resume.pdf</code> so the download button works on your live site.</p>
+            <a href="resume.pdf" download class="btn btn-primary">Download Resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <!-- EDIT: Footer credit -->
+      <p>&copy; <span id="year"></span> Zachary J. Myers. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
